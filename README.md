@@ -1,5 +1,7 @@
 # ProofPick RAW
 
+**[Download the offline ZIP](https://github.com/Manibharathink/proofpick-raw/releases/download/v1.0.0/proofpick-raw-v1.0.0.zip)** · [Share feedback](https://github.com/Manibharathink/proofpick-raw/issues)
+
 Turn a client's JPEG shortlist into a verified folder of camera originals and XMP edits. Runs locally with **Python 3.10+** and the standard library.
 
 Two photographers can both come home with `DSC_0042`. A filename search might give the editor both frames or silently pick one. ProofPick shows the conflicting paths and waits for a decision before copying anything. The receiving editor can check the handoff without access to the original cards.
